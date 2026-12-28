@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>План продвижения</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="План продвижения с прогресс-баром: пошаговый запуск в два этапа: сначала тексты и ролики с голосом в ВК и на сайте, потом съёмка видео. Дорога из десяти шагов показывает, где мы сейчас, под ней список дел с датами и статусами, дела Кати по дням, календарь публикаций и вопросы. Роадмап, дорожная карта, план-график.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1c2b);--ink:light-dark(#183451,#e8eff6);--mut:light-dark(#4d6073,#a9b9c9);--navy:light-dark(#183451,#0a1521);--teal:light-dark(#0b7566,#4fcdb8);--mint:light-dark(#dff3ee,#143a3b);--you:light-dark(#c63d1f,#ff9c82);--peach:light-dark(#ffe9e1,#43251f);--line:light-dark(#cbd6e0,#33485d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 Montserrat,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+.b{padding:clamp(32px,4.5vw,60px) max(5vw,16px)}.b>div{max-width:1160px;margin:auto}
+h1,h2,h3,p,ul,ol{margin:0}h1{font-size:clamp(32px,5vw,50px);line-height:1.08;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(25px,3.3vw,34px);line-height:1.15;font-weight:800;letter-spacing:-.015em}h3{font-size:18px;line-height:1.3;font-weight:700}
+.lead{max-width:64ch;margin-top:12px}a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px solid var(--you);outline-offset:3px}
+.navy{background:var(--navy);color:#fff}.navy .lead{color:#d5e1ec;font-size:17px}
+.pb{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;margin-top:22px}.pb strong{font-size:clamp(40px,7vw,64px);line-height:1;font-weight:800}
+.bar{height:22px;border-radius:11px;background:#3c5a78;overflow:hidden}.bar span{display:block;height:100%;background:#2fc4ab;border-radius:11px}.pb p{margin-top:8px;font-weight:700}
+/* дорога */
+.road{list-style:none;padding:0;margin-top:80px;display:grid;grid-template-columns:repeat(10,minmax(0,1fr))}
+.road li{position:relative;padding:62px 8px 0 0;font-size:14px;line-height:1.4;color:#d5e1ec}
+.road li::before{content:"";position:absolute;left:0;right:0;top:8px;height:32px;background:#3c5a78}
+.road li::after{content:"";position:absolute;left:0;right:0;top:23px;height:2px;background:repeating-linear-gradient(90deg,#b9cadb 0 14px,transparent 14px 28px)}
+.road li:first-child::before{border-radius:16px 0 0 16px}.road li:last-child::before{border-radius:0 16px 16px 0}
+.road .done::before{background:#12927f}.road .later::before{background:#2a435c}
+.road i{position:absolute;z-index:1;left:0;top:4px;width:40px;height:40px;border-radius:50%;background:#fff;color:#183451;display:grid;place-items:center;font:800 16px Montserrat,Arial,sans-serif}
+.road .now i{background:#ff7d5c;color:#1b1210;box-shadow:0 0 0 6px #ff7d5c55}.road .later i{background:#2a435c;color:#fff;border:2px solid #b9cadb}
+.road b{display:block;color:#fff;font-size:15px;line-height:1.25;margin-bottom:3px;padding-right:4px}
+.pin{position:absolute;z-index:2;left:-6px;top:-46px;background:#ff7d5c;color:#1b1210;font-weight:800;font-size:14px;padding:5px 11px;border-radius:8px;white-space:nowrap}
+.pin::after{content:"";position:absolute;left:20px;top:100%;border:7px solid transparent;border-top-color:#ff7d5c}
+.st{display:grid;grid-template-columns:4fr 4fr 2fr;margin-top:26px;font-weight:700;font-size:15px}.st span{border-top:2px solid #b9cadb;padding-top:8px;margin-right:14px}
+/* дни */
+.days{display:grid;grid-template-columns:1fr 1fr 1.7fr;gap:16px;margin-top:26px}
+.day{border-radius:16px;padding:22px;background:var(--bg)}.day .d{font-size:26px;font-weight:800;line-height:1.1}.day .t{color:var(--you);font-weight:700;margin:4px 0 12px}
+.peach{background:var(--peach)}.mint{background:var(--mint)}
+.day ul,.day ol{padding-left:20px}.day li+li{margin-top:8px}.note{margin-top:18px;max-width:75ch}
+/* шаги */
+.steps{list-style:none;padding:0;margin-top:26px}
+.steps>li{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,2.3fr);gap:8px 22px;padding:18px 0;border-top:1px solid var(--line)}
+.n{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;border:2px solid var(--line)}
+.ok .n{background:var(--teal);border-color:var(--teal);color:var(--bg)}.go .n{background:var(--you);border-color:var(--you);color:var(--bg)}
+.tag{display:inline-block;margin-top:5px;padding:3px 10px;border-radius:7px;font-size:14px;font-weight:700;border:1px solid var(--line)}
+.ok .tag{background:var(--mint);border-color:var(--mint)}.go .tag{background:var(--peach);border-color:var(--peach)}
+.sub{list-style:none;padding:0}.sub li{display:grid;grid-template-columns:22px minmax(0,1fr) 150px;gap:10px;padding:3px 0}
+.sub i{width:20px;height:20px;margin-top:2px;border-radius:50%;border:2px solid var(--mut);display:grid;place-items:center;font:800 12px Montserrat,Arial,sans-serif}
+.sub .y i{background:var(--teal);border-color:var(--teal);color:var(--bg)}.sub time{font-weight:700;font-size:15px;color:var(--mut)}.sub .y time{color:var(--teal)}
+/* календарь */
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:26px}
+.cal>div{background:var(--bg);border-radius:12px;padding:14px 12px;font-size:14px;line-height:1.35}.cal strong{display:block;font-size:17px;font-weight:800;margin-bottom:10px}
+.cal p{padding:9px;border-radius:8px;margin-top:8px;overflow-wrap:break-word}.cal .p{background:var(--navy);color:#fff}.cal .r{background:var(--peach)}.cal small{display:block;font-size:13px;font-weight:700;margin-bottom:2px}
+.path{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:16px}.path li{position:relative;font-weight:700}.path li:not(:last-child)::after{content:"→";position:absolute;right:-26px;color:var(--teal)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px 44px;margin-top:24px;padding-left:22px}.two li{padding-left:6px}.two li::marker{font-weight:800;color:var(--you)}
+.docs{margin-top:14px;padding-left:20px}
+@media(max-width:900px){
+.road{grid-template-columns:1fr;margin-top:30px}.road li{padding:6px 0 24px 60px;min-height:76px;font-size:15px}.road b{font-size:17px}
+.road li::before{left:4px;right:auto;width:32px;top:0;bottom:0;height:auto}.road li::after{left:19px;right:auto;width:2px;top:0;bottom:0;height:auto;background:repeating-linear-gradient(#b9cadb 0 12px,transparent 12px 24px)}
+.road li:first-child::before{border-radius:16px 16px 0 0}.road li:last-child::before{border-radius:0 0 16px 16px}
+.pin{position:static;display:inline-block;margin-bottom:6px}.pin::after{display:none}.st{display:none}
+.days{grid-template-columns:1fr}.steps>li{grid-template-columns:44px minmax(0,1fr);gap:8px 12px}.steps>li>.sub{grid-column:1/-1;padding-left:4px}.sub li{grid-template-columns:22px minmax(0,1fr);gap:0 10px;padding:6px 0}.sub time{grid-column:2}
+.cal{grid-template-columns:1fr}.cal>div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:0 10px;font-size:15px}.cal strong{grid-row:span 2;margin:8px 0 0}.cal p{grid-column:2;margin:0 0 6px}.cal p:last-child{margin:0}
+.two{grid-template-columns:1fr}}
+@media(min-width:901px){.only-m{display:none}}
+</style></head><body>
+<header class="b navy"><div>
+<h1>План продвижения</h1>
+<div class="pb"><strong id="pc"></strong><div><div class="bar" id="bar" role="progressbar" aria-label="Сделано шагов" aria-valuemin="0"><span id="fill"></span></div><p id="pt"></p></div></div>
+<p class="lead">Катя, вот где мы сейчас. Запуск 30 декабря, последний ролик первого этапа выходит 5 января. Сниматься для этого не нужно, видео будет вторым этапом.</p>
+<ol class="road" id="road"></ol>
+<div class="st" aria-hidden="true"><span>Подготовка, сделано</span><span>Этап 1. Тексты и голос</span><span>Этап 2. Видео</span></div>
+</div></header>
+
+<section class="b"><div>
+<h2>Что сделано и что впереди</h2>
+<p class="lead">Галочка и дата значат, что это сделано. Пустой кружок значит, что ещё нет, а дата рядом плановая.</p>
+<ol class="steps" id="s1"></ol>
+<p class="note"><b>Что ускорит запуск:</b> доступ к ВК сегодня и ответы на вопросы раньше 30-го. Эти же десять шагов подойдут и для следующей воронки.</p>
+</div></section>
+
+<section class="b mint"><div>
+<h2>Что нужно от тебя</h2>
+<div class="days">
+<div class="day"><p class="d">28 декабря</p><p class="t">Если успеешь, минут 10</p><ul><li>Дай Ольге доступ администратора к сообществу в ВК. Если его нет, создай пустое, остальное заполним мы.</li><li>Пришли своё фото для сайта и ВК.</li></ul></div>
+<div class="day"><p class="d">29 декабря</p><p class="t">Ты в дороге</p><p>От тебя ничего не нужно. Мы готовим сайт, оформление ВК, посты и тексты роликов.</p></div>
+<div class="day"><p class="d">30 декабря</p><p class="t">Около часа, можно частями</p><ol><li><b>Посмотри статью, сайт и страницу ВК</b> с телефона. Напиши «да» или что поправить. Минут 20.</li><li><b>Ответь на пять вопросов</b> внизу страницы. Минут 10.</li><li><b>Начитай тексты пяти роликов</b> на диктофон телефона, в тихой комнате. Минут 30 с дублями.</li></ol></div>
+</div>
+<p class="note"><b>Если 30-го времени будет меньше,</b> сделай первые два пункта. Голос можно записать позже: сдвинутся только ролики, а посты выйдут по плану. Если 28-го не успеешь дать доступ к ВК, начни с него 30-го.</p>
+</div></section>
+
+
+<section class="b mint"><div>
+<h2>Что и когда выходит в ВК</h2>
+<p class="lead">Даты сработают, если 30 декабря ты посмотришь материалы. Темы роликов предварительные, их можно поменять.</p>
+<div class="cal" id="cal"></div>
+<h3 style="margin-top:32px">Как человек доходит до тебя</h3>
+<ol class="path"><li>Пост или ролик</li><li>Статья в ВК</li><li>Страница практикума на сайте</li><li>Сообщение тебе «Достижения»</li><li>Две встречи, 5 990 ₽</li><li>Резюме или программа, если нужно</li></ol>
+</div></section>
+
+<section class="b navy"><div>
+<h2>Этап 2. Добавляем видео</h2>
+<p class="lead">Видео к 5 января снимать не нужно. Этап 1 работает и без видео, поэтому снимай спокойно.</p>
+<div class="days" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));color:var(--ink)" id="s2"></div>
+</div></section>
+
+<section class="b"><div>
+<h2>Пять вопросов к тебе</h2>
+<p class="lead">Ответь Ольге как удобно, текстом или голосовым. До запуска обязательно нужны первые три ответа.</p>
+<ol class="two">
+<li><b>Название.</b> Практикум «Достижения руководителя» подходит?</li>
+<li><b>Что входит, кроме двух встреч?</b> Оставляем ли проверку историй в переписке, итоговый отчёт и план шагов? Сейчас страница их обещает.</li>
+<li><b>Оплата.</b> Как клиенту удобнее платить тебе: переводом, по ссылке или по-другому?</li>
+<li><b>Встречи.</b> В какие дни января ты готова проводить встречи и сколько клиентов возьмёшь?</li>
+<li><b>Пятый пост.</b> Можно ли рассказать случай финансового директора, который получил предложение? Имени нет, но он может узнать себя. Если нельзя, заменим пост.</li>
+</ol>
+<h3 style="margin-top:34px">Что уже можно почитать</h3>
+<ul class="docs"><li><a href="https://docs.google.com/document/d/1bnjAIyZ-GWmOkjnsA9QdFB9qN6rqaOk7RKbI86Df2_Q/edit">Статья «Почему не зовут на собеседование»</a></li><li><a href="https://docs.google.com/document/d/1tVm_B9B8LAmcMzJd3qjcjzISjN0ueBgAPA8evfydmGM/edit">Черновики пяти постов</a>, ещё переделаем их под ВК</li><li><a href="https://docs.google.com/document/d/1sIoLFv1qtPg_cOE3-BsIOUptC-1u7xiaPBWFxgwt7cI/edit">Сценарий видео</a> для этапа 2, сейчас читать не нужно</li></ul>
+</div></section>
+<script>{
+const $=i=>document.getElementById(i);
+// st: ok сделано, go в работе, '' впереди. В пунктах: 1 сделано, 0 нет
+const S=[
+['Твой опыт','ok','18–24 дек',[[1,'Интервью: твой опыт, услуги и клиенты','18 декабря'],[1,'Твои правки и 8 случаев из практики','24 декабря']]],
+['Аудитория и тема','ok','24–26 дек',[[1,'Разбор аудитории: кто эти люди и что им мешает','24 декабря'],[1,'Обзор конкурентов на YouTube','26 декабря'],[1,'Выбрали тему: почему не зовут на собеседование','26 декабря']]],
+['Статья','ok','26–27 дек',[[1,'Написали статью и внесли твои правки','26 декабря'],[1,'Добавили твой раздел о поиске достижений, расширили на всех руководителей','27 декабря']]],
+['Практикум','ok','26–27 дек',[[1,'Состав и цена: 2 встречи, 5 990 ₽','27 декабря'],[1,'Твои материалы для финансового директора','27 декабря'],[1,'Черновики материалов для других руководителей и страницы практикума','27 декабря']]],
+['Сайт и ВК','go','28–29 дек',[[0,'Подключить к сайту адрес, который ты купила','28–29 декабря'],[0,'Поставить на сайт статью, страницу практикума, условия и политику данных','29 декабря'],[0,'Оформить ВК: название, обложка, описание, меню, карточка практикума','29 декабря']]],
+['Проверка и запуск','','30 дек',[[0,'Ты смотришь статью, сайт и ВК, отвечаешь на вопросы','30 декабря'],[0,'Вносим правки и проходим путь клиента с телефона','30 декабря'],[0,'Публикуем статью в ВК и закрепляем пост с ней','30 декабря']]],
+['5 постов','','31 дек – 4 янв',[[1,'Черновики пяти постов','27 декабря'],[0,'Переделать под ВК и подготовить картинки','29–30 декабря'],[0,'Посты выходят каждый день в 10:00 по Москве','31 дек – 4 янв']]],
+['5 роликов с голосом','','1–5 янв',[[0,'Написать короткие тексты','29 декабря'],[0,'Ты начитываешь их на диктофон, без камеры','30 декабря'],[0,'Добавляем к голосу картинки, надписи и субтитры','31 декабря'],[0,'Ролики выходят каждый день','1–5 января']]],
+['Съёмка видео','','Дату выбираешь ты',[[1,'Сценарий на 9–10 минут, черновик','27 декабря'],[0,'Ты правишь сценарий под свою речь','дату назовёшь ты'],[0,'Ты снимаешь видео','дату назовёшь ты']]],
+['Запуск с видео','','После съёмки',[[0,'Монтаж, обложка и описание','после съёмки'],[0,'Публикация на YouTube и в ВК, видео в статье и на сайте','после монтажа']]]
+],T={ok:'Сделано',go:'В работе','':'Впереди'};
+const N=S.length,D=S.filter(x=>x[1]=='ok').length,G=S.find(x=>x[1]=='go'),P=Math.round(D/N*100);
+$('pc').textContent=P+'%';$('fill').style.width=P+'%';$('pt').textContent=`Сделано шагов: ${D} из ${N}.`+(G?` Сейчас в работе: ${G[0]}.`:'');
+$('bar').setAttribute('aria-valuemax',N);$('bar').setAttribute('aria-valuenow',D);
+$('road').innerHTML=S.map((x,k)=>`<li class="${x[1]=='ok'?'done':x[1]=='go'?'now':k>7?'later':''}">${x[1]=='go'?'<span class="pin">Мы здесь</span>':''}<i>${x[1]=='ok'?'✓':k+1}</i><b>${x[0]}</b>${x[2]}</li>`).join('');
+$('s1').innerHTML=S.map((x,k)=>`<li class="${x[1]}"><div class="n">${k+1}</div><div><h3>${x[0]}</h3><span class="tag">${T[x[1]]}</span></div><ul class="sub">${x[3].map(p=>`<li class="${p[0]?'y':''}"><i>${p[0]?'✓':''}</i><span>${p[1]}</span><time>${p[2]}</time></li>`).join('')}</ul></li>`).join('');
+$('cal').innerHTML=[
+['30 дек, ср','Закреплённый пост','Статья вышла'],
+['31 дек, чт','Пост 1','Новые отклики ничего не меняют'],
+['1 янв, пт','Пост 2','Если цифры закрыты','Ролик 1','В ответ тишина'],
+['2 янв, сб','Пост 3','«Я просто делал свою работу»','Ролик 2','Где было трудно?'],
+['3 янв, вс','Пост 4','Почему по резюме не видно уровня','Ролик 3','«Это похоже на хвастовство»'],
+['4 янв, пн','Пост 5','Вопрос о смене компаний','Ролик 4','Результат без цифр'],
+['5 янв, вт','','','Ролик 5','Одна строка: было и стало']
+].map(d=>`<div><strong>${d[0]}</strong>${d[1]?`<p class="p"><small>${d[1]}</small>${d[2]}</p>`:''}${d[3]?`<p class="r"><small>${d[3]}</small>${d[4]}</p>`:''}</div>`).join('');
+$('s2').innerHTML=[
+['Ты, шаг 9','Поправить сценарий','Прочитай вслух и перепиши под свою речь. Видео на 9–10 минут, черновик готов.'],
+['Ты, шаг 9','Снять видео','Выбери спокойный день и назови дату Ольге.'],
+['Мы, шаг 10','Смонтировать','Монтаж, обложка, описание и ссылки. Ты смотришь готовое видео до публикации.'],
+['Мы, шаг 10','Запустить с видео','Выкладываем на YouTube и в ВК, добавляем в статью и на сайт. Потом делаем новые посты и ролики.']
+].map(s=>`<div class="day"><p class="t" style="margin:0 0 4px${s[0][0]=='М'?';color:var(--teal)':''}">${s[0]}</p><h3 style="margin-bottom:8px">${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+}</script></body></html>
