@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>План продвижения · Марина Духвалова</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141c2c);--ink:light-dark(#2a2a2a,#efeae2);--mut:light-dark(#5c5c62,#b4b3b4);--navy:light-dark(#1b2a47,#0d1525);--teal:light-dark(#1b2a47,#e2d16d);--mint:light-dark(#f4f0ea,#1d2840);--you:light-dark(#c61a21,#ff9a94);--peach:light-dark(#f9e6e4,#46262b);--line:light-dark(#d8d1c6,#3a4660)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Inter,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+.b{padding:clamp(32px,4.5vw,60px) max(5vw,16px)}.b>div{max-width:1160px;margin:auto}
+h1,h2,h3,p,ul,ol{margin:0}h1{font-size:clamp(32px,5vw,50px);line-height:1.08;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(25px,3.3vw,34px);line-height:1.15;font-weight:800;letter-spacing:-.015em}h3{font-size:18px;line-height:1.3;font-weight:700}
+.lead{max-width:64ch;margin-top:12px}a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px solid var(--you);outline-offset:3px}
+.navy{background:var(--navy);color:#fff}.navy .lead{color:#e4dfd6;font-size:17px}
+.pb{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;margin-top:22px}.pb strong{font-size:clamp(40px,7vw,64px);line-height:1;font-weight:800}
+.bar{height:22px;border-radius:11px;background:#40506f;overflow:hidden}.bar span{display:block;height:100%;background:#e2d16d;border-radius:11px}.pb p{margin-top:8px;font-weight:700}
+/* дорога */
+.road{list-style:none;padding:0;margin-top:80px;display:grid;grid-template-columns:repeat(10,minmax(0,1fr))}
+.road li{position:relative;padding:62px 8px 0 0;font-size:14px;line-height:1.4;color:#e4dfd6}
+.road li::before{content:"";position:absolute;left:0;right:0;top:8px;height:32px;background:#40506f}
+.road li::after{content:"";position:absolute;left:0;right:0;top:23px;height:2px;background:repeating-linear-gradient(90deg,#c9c3b8 0 14px,transparent 14px 28px)}
+.road li:first-child::before{border-radius:16px 0 0 16px}.road li:last-child::before{border-radius:0 16px 16px 0}
+.road .done::before{background:#8b8250}.road .later::before{background:#2c3b59}
+.road i{position:absolute;z-index:1;left:0;top:4px;width:40px;height:40px;border-radius:50%;background:#fff;color:#1b2a47;display:grid;place-items:center;font:800 16px Inter,Arial,sans-serif}
+.road .now i{background:#e2d16d;color:#1b2a47;box-shadow:0 0 0 6px #e2d16d55}.road .later i{background:#2c3b59;color:#fff;border:2px solid #c9c3b8}
+.road b{display:block;color:#fff;font-size:15px;line-height:1.25;margin-bottom:3px;padding-right:4px}
+.pin{position:absolute;z-index:2;left:-6px;top:-46px;background:#e2d16d;color:#1b2a47;font-weight:800;font-size:14px;padding:5px 11px;border-radius:8px;white-space:nowrap}
+.pin::after{content:"";position:absolute;left:20px;top:100%;border:7px solid transparent;border-top-color:#e2d16d}
+.st{display:grid;grid-template-columns:4fr 4fr 2fr;margin-top:26px;font-weight:700;font-size:15px}.st span{border-top:2px solid #c9c3b8;padding-top:8px;margin-right:14px}
+/* дни */
+.days{display:grid;grid-template-columns:1fr 1fr 1.7fr;gap:16px;margin-top:26px}
+.day{border-radius:16px;padding:22px;background:var(--bg)}.day .d{font-size:26px;font-weight:800;line-height:1.1}.day .t{color:var(--you);font-weight:700;margin:4px 0 12px}
+.peach{background:var(--peach)}.mint{background:var(--mint)}
+.day ul,.day ol{padding-left:20px}.day li+li{margin-top:8px}.note{margin-top:18px;max-width:75ch}
+/* шаги */
+.steps{list-style:none;padding:0;margin-top:26px}
+.steps>li{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,2.3fr);gap:8px 22px;padding:18px 0;border-top:1px solid var(--line)}
+.n{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;border:2px solid var(--line)}
+.ok .n{background:var(--teal);border-color:var(--teal);color:var(--bg)}.go .n{background:var(--you);border-color:var(--you);color:var(--bg)}
+.tag{display:inline-block;margin-top:5px;padding:3px 10px;border-radius:7px;font-size:14px;font-weight:700;border:1px solid var(--line)}
+.ok .tag{background:var(--mint);border-color:var(--mint)}.go .tag{background:var(--peach);border-color:var(--peach)}
+.sub{list-style:none;padding:0}.sub li{display:grid;grid-template-columns:22px minmax(0,1fr) 150px;gap:10px;padding:3px 0}
+.sub i{width:20px;height:20px;margin-top:2px;border-radius:50%;border:2px solid var(--mut);display:grid;place-items:center;font:800 12px Inter,Arial,sans-serif}
+.sub .y i{background:var(--teal);border-color:var(--teal);color:var(--bg)}.sub time{font-weight:700;font-size:15px;color:var(--mut)}.sub .y time{color:var(--teal)}
+/* календарь */
+.cal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:26px}
+.cal>div{background:var(--bg);border-radius:12px;padding:14px 12px;font-size:14px;line-height:1.35}.cal strong{display:block;font-size:17px;font-weight:800;margin-bottom:10px}
+.cal p{padding:9px;border-radius:8px;margin-top:8px;overflow-wrap:break-word}.cal .p{background:var(--navy);color:#fff}.cal .r{background:var(--peach)}.cal small{display:block;font-size:13px;font-weight:700;margin-bottom:2px}
+.path{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:16px}.path li{position:relative;font-weight:700}.path li:not(:last-child)::after{content:"→";position:absolute;right:-26px;color:var(--teal)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px 44px;margin-top:24px;padding-left:22px}.two li{padding-left:6px}.two li::marker{font-weight:800;color:var(--you)}
+.docs{margin-top:14px;padding-left:20px}
+@media(max-width:900px){
+.road{grid-template-columns:1fr;margin-top:30px}.road li{padding:6px 0 24px 60px;min-height:76px;font-size:15px}.road b{font-size:17px}
+.road li::before{left:4px;right:auto;width:32px;top:0;bottom:0;height:auto}.road li::after{left:19px;right:auto;width:2px;top:0;bottom:0;height:auto;background:repeating-linear-gradient(#c9c3b8 0 12px,transparent 12px 24px)}
+.road li:first-child::before{border-radius:16px 16px 0 0}.road li:last-child::before{border-radius:0 0 16px 16px}
+.pin{position:static;display:inline-block;margin-bottom:6px}.pin::after{display:none}.st{display:none}
+.days{grid-template-columns:1fr}.steps>li{grid-template-columns:44px minmax(0,1fr);gap:8px 12px}.steps>li>.sub{grid-column:1/-1;padding-left:4px}.sub li{grid-template-columns:22px minmax(0,1fr);gap:0 10px;padding:6px 0}.sub time{grid-column:2}
+.cal{grid-template-columns:1fr}.cal>div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:0 10px;font-size:15px}.cal strong{grid-row:span 2;margin:8px 0 0}.cal p{grid-column:2;margin:0 0 6px}.cal p:last-child{margin:0}
+.two{grid-template-columns:1fr}}
+@media(min-width:901px){.only-m{display:none}}
+
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;letter-spacing:0}h1{font-size:clamp(40px,6vw,62px)}h2{font-size:clamp(31px,4vw,42px)}
+.road b{font-size:14px}
+.day .d,.pb strong{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700}.day .d{font-size:30px}
+</style></head><body>
+<header class="b navy"><div>
+<h1>План продвижения</h1>
+<div class="pb"><strong id="pc"></strong><div><div class="bar" id="bar" role="progressbar" aria-label="Сделано шагов" aria-valuemin="0"><span id="fill"></span></div><p id="pt"></p></div></div>
+<p class="lead">Марина, вот где мы сейчас. Запуск в понедельник, 11 января: это первый рабочий день после праздников, у руководителей снова начинаются совещания. Первый этап полностью на текстах и каруселях, видео добавим вторым.</p>
+<ol class="road" id="road"></ol>
+<div class="st" aria-hidden="true"><span>Подготовка</span><span>Этап 1. Тексты ведут на консультацию</span><span>Этап 2. Видео</span></div>
+</div></header>
+
+<section class="b"><div>
+<h2>Что сделано и что впереди</h2>
+<p class="lead">Галочка и дата значат, что это сделано. Пустой кружок значит, что ещё нет, а дата рядом плановая.</p>
+<ol class="steps" id="s1"></ol>
+<p class="note"><b>Что ускорит запуск:</b> доступ к сообществу ВК и ссылка на Telegram-канал до Нового года.</p>
+</div></section>
+
+<section class="b mint"><div>
+<h2>Что нужно от вас</h2>
+<div class="days">
+<div class="day"><p class="d">30 декабря</p><p class="t">Минут 5</p><ul><li>Дайте нам доступ администратора к сообществу «Красивая речь» в ВК.</li><li>Пришлите ссылку на Telegram-канал. Если его ещё нет, так и напишите, создадим.</li></ul></div>
+<div class="day"><p class="d">31 дек – 7 янв</p><p class="t">Праздники</p><p>От вас ничего не нужно. Мы готовим статью, страницу консультации, оформление ВК и Telegram, посты и карусели.</p></div>
+<div class="day"><p class="d">8–9 января</p><p class="t">Около часа, можно частями</p><ol><li><b>Посмотрите статью и страницу консультации</b> с телефона. Напишите «да» или что поправить. Минут 25.</li><li><b>Просмотрите посты и карусели.</b> Важно, чтобы каждое утверждение звучало так, как сказали бы вы. Минут 25.</li><li><b>Ответьте на пять вопросов</b> внизу страницы. Минут 10.</li></ol></div>
+</div>
+<p class="note"><b>После запуска</b> на каждого клиента: анализ записи на приборе и отчёт в течение 3 дней, затем 15 минут консультации. На вопросы в чате вы отвечаете по понедельникам, средам и пятницам с 10 до 12 по Москве.</p>
+</div></section>
+
+<section class="b"><div>
+<h2>Куда ведут тексты</h2>
+<p class="lead">Все посты и карусели первого этапа ведут к одному предложению: замер голоса и консультация, 2 990 ₽.</p>
+<ol class="path"><li>Пост или карусель</li><li>Статья «Голос дрожит на совещании»</li><li>Страница консультации</li><li>Запись голоса на телефон</li><li>Отчёт и 15 минут с вами</li><li>Курс «Голос мастера», если нужен</li></ol>
+<p class="note">Кто пока не готов к консультации, подписывается на Telegram-канал. Если показатели низкие или голос хрипит постоянно, человек сначала идёт к фониатру, а оплату берём после его заключения.</p>
+</div></section>
+
+<section class="b mint"><div>
+<h2>Что и когда выходит</h2>
+<p class="lead">ВК и Telegram, каждый рабочий день в 10:00 по Москве. Темы предварительные, их можно поменять.</p>
+<div class="cal" id="cal"></div>
+</div></section>
+
+<section class="b navy"><div>
+<h2>Этап 2. Добавляем видео</h2>
+<p class="lead">Этап 1 работает и без видео, поэтому снимать можно спокойно, после 22 января. Начнём с того, что у вас уже записано.</p>
+<div class="days" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));color:var(--ink)" id="s2"></div>
+</div></section>
+
+<section class="b"><div>
+<h2>Пять вопросов к вам</h2>
+<p class="lead">Ответьте как удобно, текстом или голосовым. До запуска обязательно нужны первые четыре ответа.</p>
+<ol class="two">
+<li><b>Что входит в 2 990 ₽?</b> По вашему ответу это анализ теста, отчёт с рекомендованным планом и консультация 15 минут. Оставляем ли ещё чат на 14 дней и повторный замер? Сейчас статья обещает и повторный замер.</li>
+<li><b>Запись и оплата.</b> Куда человеку писать, чтобы записаться: в сообщения ВК или в Telegram? Как удобнее принимать оплату: переводом, по ссылке или по-другому?</li>
+<li><b>Время.</b> В какие дни вы готовы проводить консультации и сколько человек возьмёте в неделю?</li>
+<li><b>Адрес страницы.</b> Есть ли у вас свой сайт или домен? Если нет, начнём с временного адреса.</li>
+<li><b>Готовые видео.</b> Какие упражнения у вас уже записаны и где они лежат? Это для этапа 2.</li>
+</ol>
+</div></section>
+<script>{
+const $=i=>document.getElementById(i);
+// st: ok сделано, go в работе, '' впереди. В пунктах: 1 сделано, 0 нет
+const S=[
+['Ваш опыт','ok','8–23 дек',[[1,'Интервью: опыт, продукты, клиенты','8 декабря'],[1,'Ваши правки, фишки и истории клиентов','15 и 23 декабря']]],
+['Аудитория и тема','ok','15–16 дек',[[1,'Разбор аудитории, начинаем с руководителей','15 декабря'],[1,'Как клиенты сами говорят о проблеме: 746 отзывов и комментариев по теме','16 декабря'],[1,'Выбрали тему: голос дрожит на совещании','16 декабря']]],
+['Статья','go','до 4 янв',[[1,'Написали статью с проверкой «Два голоса»','16 декабря'],[1,'Добавили 7 параметров прибора и историю лектора','24 декабря'],[1,'Вы ответили на вопросы по статье','24 декабря'],[0,'Вносим ваши ответы: почему дрожит голос, как записать тест, раздел о вас','до 4 января']]],
+['Консультация','','до 6 янв',[[1,'Решили: замер по записи с телефона','16 декабря'],[1,'Ваша инструкция к записи и срок отчёта, 3 дня','24 декабря'],[0,'Собрать бланк отчёта, чтобы вы заполняли его быстро','до 5 января'],[0,'Сделать страницу консультации: что входит, цена, как записаться','до 6 января']]],
+['ВК и Telegram','','30 дек – 7 янв',[[0,'Вы даёте доступ к ВК и ссылку на Telegram','30 декабря'],[0,'Оформить ВК: обложка, описание, меню, карточка консультации','до 7 января'],[0,'Оформить Telegram: описание и закреплённый пост','до 7 января']]],
+['Проверка и запуск','','8–11 янв',[[0,'Вы смотрите материалы и отвечаете на вопросы','8–9 января'],[0,'Вносим правки и проходим путь клиента с телефона','10 января'],[0,'Публикуем статью и закрепляем пост с ней','11 января']]],
+['5 постов','','12–22 янв',[[0,'Написать тексты','до 7 января'],[0,'Посты выходят в ВК и Telegram','12–22 января']]],
+['5 каруселей','','13–22 янв',[[1,'Шаблон каруселей в вашем стиле','18 декабря'],[0,'Написать тексты и собрать картинки','до 7 января'],[0,'Карусели выходят в ВК и Telegram','13–22 января']]],
+['Съёмка видео','','Дату выбираете вы',[[0,'Разобрать уже записанные видео с упражнениями','после 22 января'],[0,'Подготовить сценарий по статье, вы правите его под свою речь','после 22 января'],[0,'Вы снимаете видео','дату назовёте вы']]],
+['Запуск с видео','','После съёмки',[[0,'Монтаж, обложка и описание','после съёмки'],[0,'Публикация в ВК, Telegram и на YouTube, видео в статье и на странице','после монтажа']]]
+],T={ok:'Сделано',go:'В работе','':'Впереди'};
+const N=S.length,D=S.filter(x=>x[1]=='ok').length,G=S.find(x=>x[1]=='go'),P=Math.round(D/N*100);
+$('pc').textContent=P+'%';$('fill').style.width=P+'%';$('pt').textContent=`Сделано шагов: ${D} из ${N}.`+(G?` Сейчас в работе: ${G[0]}.`:'');
+$('bar').setAttribute('aria-valuemax',N);$('bar').setAttribute('aria-valuenow',D);
+$('road').innerHTML=S.map((x,k)=>`<li class="${x[1]=='ok'?'done':x[1]=='go'?'now':k>7?'later':''}">${x[1]=='go'?'<span class="pin">Мы здесь</span>':''}<i>${x[1]=='ok'?'✓':k+1}</i><b>${x[0]}</b>${x[2]}</li>`).join('');
+$('s1').innerHTML=S.map((x,k)=>`<li class="${x[1]}"><div class="n">${k+1}</div><div><h3>${x[0]}</h3><span class="tag">${T[x[1]]}</span></div><ul class="sub">${x[3].map(p=>`<li class="${p[0]?'y':''}"><i>${p[0]?'✓':''}</i><span>${p[1]}</span><time>${p[2]}</time></li>`).join('')}</ul></li>`).join('');
+$('cal').innerHTML=[
+['11 янв, пн','Закреплённый пост','Статья вышла'],
+['12 янв, вт','Пост 1','Доклад выучен, а голос всё равно дрожит'],
+['13 янв, ср','','','Карусель 1','Проверка «Два голоса»: нужен только диктофон'],
+['14 янв, чт','Пост 2','«Мне кажется, я плохо говорю»'],
+['15 янв, пт','','','Карусель 2','Где у голоса заканчивается запас'],
+['18 янв, пн','Пост 3','Новая должность и совещание каждый понедельник'],
+['19 янв, вт','','','Карусель 3','5 признаков, что голосу не хватает запаса'],
+['20 янв, ср','Пост 4','Логопед, психолог или тренер: к кому идти'],
+['21 янв, чт','','','Карусель 4','Неделя скороговорок, а разницы нет'],
+['22 янв, пт','Пост 5','Что прибор видит в голосе, а на слух не заметно','Карусель 5','Как проходит консультация, по шагам']
+].map(d=>`<div><strong>${d[0]}</strong>${d[1]?`<p class="p"><small>${d[1]}</small>${d[2]}</p>`:''}${d[3]?`<p class="r"><small>${d[3]}</small>${d[4]}</p>`:''}</div>`).join('');
+$('s2').innerHTML=[
+['Вы, шаг 9','Прислать готовые видео','Список упражнений и ссылки. Подходящие можно показать сразу, без новой съёмки.'],
+['Вы, шаг 9','Снять видео по статье','Мы готовим сценарий, вы правите его под свою речь и называете день съёмки.'],
+['Мы, шаг 10','Смонтировать','Монтаж, обложка, описание и ссылки. Вы смотрите готовое видео до публикации.'],
+['Мы, шаг 10','Запустить с видео','Выкладываем в ВК, Telegram и на YouTube, добавляем в статью и на страницу консультации. Из него же делаем короткие ролики.']
+].map(s=>`<div class="day"><p class="t" style="margin:0 0 4px${s[0][0]=='М'?';color:var(--teal)':''}">${s[0]}</p><h3 style="margin-bottom:8px">${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+}</script></body></html>
